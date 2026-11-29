@@ -281,7 +281,7 @@ function kasir
     echo ""
 
     mkdir -p $HOME/storage/shared/struk
-    set nomor_struk (date +%d-%m-%Y_%H%M%S)
+    set nomor_struk (date +%d%m%Y_%H%M%S)
     set tanggal (date +%d-%m-%Y)
     set jam (date "+%H:%M:%S")
     set nama_file $HOME/storage/shared/struk/struk-$nomor_struk.txt
