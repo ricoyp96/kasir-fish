@@ -116,7 +116,7 @@ function pengaturan_toko
 
         # --- INPUT NO. TELP: HANYA ANGKA, MAX 12 DIGIT ---
     while true
-        read -P "No. Telp [$telp_toko]: " baru_telp
+        read -P "No. Telpon : " baru_telp
 
         if test -z "$baru_telp"
             break
@@ -130,13 +130,13 @@ function pengaturan_toko
 
         # Cek harus angka doang
         if not string match -qr '^[0-9]+$' -- $baru_telp
-            echo "No. Telp harus angka doang! '$baru_telp' ada hurufnya."
+            echo "No. Telp harus angka!"
             continue
         end
 
         # Cek maksimal 12 digit
         if test (string length -- $baru_telp) -gt 12
-            echo "Kepanjangan! Maksimal 12 digit. Kamu input "(string length -- $baru_telp)" digit."
+            echo "Maksimal 12 digit. Kamu input "(string length -- $baru_telp)" digit."
             continue
         end
 
@@ -173,7 +173,6 @@ function pengaturan_toko
     save_config
     echo ""
     echo "Tersimpan!"
-    echo "Toko: $nama_toko | Kasir: $nama_kasir"
     echo "Tekan Enter..."
     read
 end
