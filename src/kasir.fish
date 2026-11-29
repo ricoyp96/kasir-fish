@@ -180,7 +180,7 @@ end
 function kasir
     clear
     echo "=============================="
-    echo "      KASIR FISH v1.1.0       "
+    echo "      KASIR FISH v1.1.1       "
     echo "     github.com/ricoyp96   "
     echo "=============================="
     echo "Perintah:"
@@ -288,9 +288,9 @@ function kasir
     
     # --- INI KHUSUS FILE TXT ---
     echo "========================================" > $nama_file
-    echo "          $nama_toko" >> $nama_file
+    echo "      $nama_toko" >> $nama_file
     echo "      $alamat_toko" >> $nama_file
-    echo "            Telp: $telp_toko" >> $nama_file
+    echo "      Telp: $telp_toko" >> $nama_file
     echo "========================================" >> $nama_file
     echo "No Struk : STR-$nomor_struk" >> $nama_file
     echo "Tanggal  : "$tanggal >> $nama_file
@@ -326,7 +326,7 @@ end
 while true
     clear
     echo "=============================="
-    echo "      KASIR FISH v1.1.0       "
+    echo "      KASIR FISH v1.1.1       "
     echo "     github.com/ricoyp96   "
     echo "=============================="
     echo "Toko: $nama_toko"
