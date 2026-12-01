@@ -34,6 +34,12 @@ git clone https://github.com/ricoyp96/kasir-fish.git
 cd ~/kasir-fish
 fish src/kasir.fish
 ```
+atau
+```bash
+cd ~/kasir-fish
+chmod -x src/kasir.fish
+./src/kasir.fish
+```
 
 ## 4. Cara pakai
 
